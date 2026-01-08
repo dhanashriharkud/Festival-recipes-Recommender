@@ -1,0 +1,48 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (old Flask files)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Node modules (if using any build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build files
+dist/
+build/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Old Flask files (can be removed)
+app.py
+requirements.txt
+templates/
+static/style.css
+data.js
+
+# Keep data folder and images
+!data/
+!images/
+

@@ -1,0 +1,483 @@
+{
+  "festivalRecipes": {
+    "Diwali": ["Karanji", "Chakli", "Shankarpali", "Ladoo", "Chivda"],
+    "Ganesh Chaturthi": ["Ukadiche Modak", "Fried Modak", "Puran Poli", "Ladoo"],
+    "Makar Sankranti": ["Tilgul Ladoo", "Til Chikki", "Bhakri", "Khichdi"],
+    "Holi": ["Puran Poli", "Thandai", "Dahi Vada", "Gujia"],
+    "Navratri": ["Sabudana Khichdi", "Sabudana Vada", "Rajgira Ladoo", "Peanut Poha"],
+    "Gudi Padwa": ["Shrikhand Puri", "Puran Poli", "Aamti", "Basundi"],
+    "Pongal": ["Ven Pongal", "Sakkarai Pongal"],
+    "Onam": ["Avial", "Ada Pradhaman"],
+    "Baisakhi": ["Sarson ka Saag", "Makki di Roti"],
+    "Durga Puja": ["Khichuri", "Labra"],
+    "Eid": ["Sheer Khurma", "Chicken Biryani"],
+    "Christmas": ["Plum Cake"],
+    "Janmashtami": ["Panjiri", "Makhan Mishri"],
+    "Raksha Bandhan": ["Kheer", "Malpua"],
+    "Ugadi": ["Ugadi Pachadi", "Pulihora"],
+    "Bihu": ["Til Pitha"],
+    "Lohri": ["Gajak", "Til Ladoo"],
+    "Chhath Puja": ["Thekua"],
+    "Vishu": ["Vishu Kanji", "Avial"]
+  },
+  "festivalDates": {
+    "Diwali": "2025-10-20",
+    "Ganesh Chaturthi": "2025-09-02",
+    "Makar Sankranti": "2025-01-14",
+    "Holi": "2025-03-14",
+    "Navratri": "2025-09-22",
+    "Gudi Padwa": "2025-03-30",
+    "Pongal": "2025-01-15",
+    "Onam": "2025-09-07",
+    "Baisakhi": "2025-04-13",
+    "Durga Puja": "2025-10-01",
+    "Eid": "2025-03-31",
+    "Christmas": "2025-12-25",
+    "Janmashtami": "2025-08-16",
+    "Raksha Bandhan": "2025-08-09",
+    "Ugadi": "2025-03-30",
+    "Bihu": "2025-04-14",
+    "Lohri": "2025-01-13",
+    "Chhath Puja": "2025-11-01",
+    "Vishu": "2025-04-14"
+  },
+  "recipeDetails": {
+    "Karanji": {
+      "ingredients": [
+        "2 cups all-purpose flour", "3 tbsp ghee", "Pinch of salt",
+        "1 cup grated dry coconut", "1/2 cup powdered sugar",
+        "2 tbsp chopped dry fruits", "Cardamom powder", "Oil for frying"
+      ],
+      "steps": [
+        "Make a stiff dough with flour, ghee, salt, and water. Rest 20 minutes.",
+        "Mix coconut, sugar, dry fruits, and cardamom for stuffing.",
+        "Roll small discs, add stuffing, seal, and crimp edges.",
+        "Deep fry on medium heat until golden."
+      ]
+    },
+    "Chakli": {
+      "ingredients": [
+        "2 cups rice flour", "1 cup urad dal flour", "2 tbsp sesame seeds",
+        "1 tsp cumin seeds", "1/2 tsp asafoetida", "Salt to taste", "Oil for frying"
+      ],
+      "steps": [
+        "Mix all dry ingredients in a bowl.",
+        "Add water gradually to make a soft dough.",
+        "Use chakli maker to make spiral shapes.",
+        "Deep fry until golden and crisp."
+      ]
+    },
+    "Shankarpali": {
+      "ingredients": [
+        "2 cups all-purpose flour", "1/2 cup sugar", "1/4 cup ghee",
+        "1/4 cup milk", "Oil for frying"
+      ],
+      "steps": [
+        "Make dough with flour, sugar, ghee, and milk.",
+        "Roll thin and cut into diamond shapes.",
+        "Deep fry until golden brown.",
+        "Cool and store in airtight container."
+      ]
+    },
+    "Ladoo": {
+      "ingredients": [
+        "2 cups besan (gram flour)", "1 cup ghee", "1 cup sugar",
+        "1/4 cup chopped nuts", "Cardamom powder"
+      ],
+      "steps": [
+        "Roast besan in ghee until golden and aromatic.",
+        "Add sugar, nuts, and cardamom powder.",
+        "Mix well and shape into round ladoos.",
+        "Cool completely before storing."
+      ]
+    },
+    "Chivda": {
+      "ingredients": [
+        "2 cups poha (flattened rice)", "1/2 cup peanuts", "1/4 cup cashews",
+        "1/4 cup raisins", "2 tbsp oil", "Curry leaves", "Green chilies", "Salt"
+      ],
+      "steps": [
+        "Roast poha until crisp and set aside.",
+        "Fry peanuts, cashews, and raisins separately.",
+        "Temper oil with curry leaves and green chilies.",
+        "Mix everything together and season with salt."
+      ]
+    },
+    "Ukadiche Modak": {
+      "ingredients": [
+        "1 cup rice flour", "1 cup grated coconut", "1/2 cup jaggery",
+        "1/4 cup chopped nuts", "Cardamom powder", "Ghee"
+      ],
+      "steps": [
+        "Make rice flour dough with hot water.",
+        "Prepare coconut-jaggery stuffing with nuts.",
+        "Shape modaks and steam for 15-20 minutes.",
+        "Serve hot with ghee."
+      ]
+    },
+    "Fried Modak": {
+      "ingredients": [
+        "1 cup all-purpose flour", "1 cup grated coconut", "1/2 cup jaggery",
+        "1/4 cup chopped nuts", "Cardamom powder", "Oil for frying"
+      ],
+      "steps": [
+        "Make flour dough with water and oil.",
+        "Prepare coconut-jaggery stuffing.",
+        "Shape modaks and deep fry until golden.",
+        "Drain excess oil and serve."
+      ]
+    },
+    "Puran Poli": {
+      "ingredients": [
+        "2 cups all-purpose flour", "1 cup chana dal", "1 cup jaggery",
+        "1/4 cup ghee", "Cardamom powder", "Nutmeg powder"
+      ],
+      "steps": [
+        "Cook chana dal and make puran with jaggery.",
+        "Make soft dough with flour and ghee.",
+        "Roll puran polis and cook on tawa with ghee.",
+        "Serve hot with milk or ghee."
+      ]
+    },
+    "Tilgul Ladoo": {
+      "ingredients": [
+        "1 cup sesame seeds", "1/2 cup jaggery", "1/4 cup ghee",
+        "1/4 cup chopped nuts", "Cardamom powder"
+      ],
+      "steps": [
+        "Roast sesame seeds until golden and aromatic.",
+        "Melt jaggery with little water to make syrup.",
+        "Mix sesame seeds with jaggery syrup.",
+        "Shape into ladoos while warm."
+      ]
+    },
+    "Til Chikki": {
+      "ingredients": [
+        "1 cup sesame seeds", "1/2 cup jaggery", "1 tbsp ghee",
+        "1/4 cup chopped nuts"
+      ],
+      "steps": [
+        "Roast sesame seeds and set aside.",
+        "Melt jaggery with ghee to make syrup.",
+        "Mix sesame seeds and nuts with syrup.",
+        "Spread on greased plate and cut into squares."
+      ]
+    },
+    "Bhakri": {
+      "ingredients": [
+        "2 cups jowar flour", "1/2 cup water", "Salt to taste", "Ghee"
+      ],
+      "steps": [
+        "Mix jowar flour with salt and water.",
+        "Knead to make soft dough.",
+        "Roll into thick bhakris.",
+        "Cook on tawa until golden spots appear."
+      ]
+    },
+    "Khichdi": {
+      "ingredients": [
+        "1 cup rice", "1/2 cup moong dal", "2 tbsp ghee",
+        "1 tsp cumin seeds", "1/2 tsp turmeric", "Salt to taste"
+      ],
+      "steps": [
+        "Wash rice and dal together.",
+        "Heat ghee and add cumin seeds.",
+        "Add rice, dal, turmeric, and salt.",
+        "Cook with water until soft and mushy."
+      ]
+    },
+    "Thandai": {
+      "ingredients": [
+        "1/4 cup almonds", "1/4 cup cashews", "2 tbsp poppy seeds",
+        "1 tbsp fennel seeds", "1/2 cup sugar", "1 liter milk", "Rose water"
+      ],
+      "steps": [
+        "Soak nuts and seeds for 2 hours.",
+        "Grind to make smooth paste.",
+        "Mix with milk, sugar, and rose water.",
+        "Strain and serve chilled."
+      ]
+    },
+    "Dahi Vada": {
+      "ingredients": [
+        "1 cup urad dal", "1 cup yogurt", "1/2 cup sugar",
+        "1/4 cup tamarind chutney", "Red chili powder", "Cumin powder"
+      ],
+      "steps": [
+        "Soak urad dal and grind to smooth batter.",
+        "Make vadas and deep fry until golden.",
+        "Soak in water and squeeze excess water.",
+        "Serve with sweetened yogurt and chutneys."
+      ]
+    },
+    "Gujia": {
+      "ingredients": [
+        "2 cups all-purpose flour", "1/2 cup ghee", "1 cup khoya",
+        "1/2 cup sugar", "1/4 cup chopped nuts", "Oil for frying"
+      ],
+      "steps": [
+        "Make dough with flour and ghee.",
+        "Prepare khoya stuffing with sugar and nuts.",
+        "Shape gujias and seal edges properly.",
+        "Deep fry until golden brown."
+      ]
+    },
+    "Sabudana Khichdi": {
+      "ingredients": [
+        "1 cup sabudana", "2 tbsp oil", "1 tsp cumin seeds",
+        "2 green chilies", "1/4 cup peanuts", "Salt", "Lemon juice"
+      ],
+      "steps": [
+        "Soak sabudana for 2 hours and drain.",
+        "Heat oil and add cumin seeds and chilies.",
+        "Add peanuts and sabudana.",
+        "Cook until translucent and season with salt."
+      ]
+    },
+    "Sabudana Vada": {
+      "ingredients": [
+        "1 cup sabudana", "2 boiled potatoes", "1/4 cup peanuts",
+        "2 green chilies", "Coriander leaves", "Oil for frying"
+      ],
+      "steps": [
+        "Soak sabudana and mash boiled potatoes.",
+        "Mix all ingredients to make dough.",
+        "Shape into small vadas.",
+        "Deep fry until golden and crisp."
+      ]
+    },
+    "Rajgira Ladoo": {
+      "ingredients": [
+        "1 cup rajgira flour", "1/2 cup jaggery", "1/4 cup ghee",
+        "1/4 cup chopped nuts", "Cardamom powder"
+      ],
+      "steps": [
+        "Roast rajgira flour in ghee until aromatic.",
+        "Melt jaggery with little water.",
+        "Mix flour with jaggery syrup and nuts.",
+        "Shape into ladoos while warm."
+      ]
+    },
+    "Peanut Poha": {
+      "ingredients": [
+        "2 cups thick poha", "1/4 cup peanuts", "2 tbsp oil",
+        "1 tsp mustard seeds", "Curry leaves", "Green chilies", "Salt"
+      ],
+      "steps": [
+        "Wash poha and drain excess water.",
+        "Heat oil and add mustard seeds, curry leaves.",
+        "Add peanuts and green chilies.",
+        "Add poha and cook for 2-3 minutes."
+      ]
+    },
+    "Shrikhand Puri": {
+      "ingredients": [
+        "2 cups yogurt", "1/2 cup sugar", "1/4 cup chopped nuts",
+        "Cardamom powder", "Saffron", "2 cups all-purpose flour", "Oil for frying"
+      ],
+      "steps": [
+        "Hang yogurt in muslin cloth for 2 hours.",
+        "Mix with sugar, nuts, and flavorings.",
+        "Make puris with flour and deep fry.",
+        "Serve shrikhand with hot puris."
+      ]
+    },
+    "Aamti": {
+      "ingredients": [
+        "1 cup toor dal", "1/2 cup tamarind pulp", "2 tbsp oil",
+        "1 tsp mustard seeds", "Curry leaves", "Turmeric", "Salt"
+      ],
+      "steps": [
+        "Cook toor dal until soft and mash.",
+        "Extract tamarind pulp and add to dal.",
+        "Temper oil with mustard seeds and curry leaves.",
+        "Add to dal and season with salt and turmeric."
+      ]
+    },
+    "Basundi": {
+      "ingredients": [
+        "1 liter full-fat milk", "1/4 cup sugar", "Cardamom, saffron", "Chopped nuts"
+      ],
+      "steps": [
+        "Simmer milk, stirring, until reduced by a third.",
+        "Add sugar, cardamom, saffron; cool and garnish."
+      ]
+    },
+    "Ven Pongal": {
+      "ingredients": ["1 cup rice", "1/2 cup moong dal", "Ghee", "Cumin", "Pepper", "Ginger", "Curry leaves", "Salt"],
+      "steps": ["Cook rice and dal together until soft.", "Temper ghee with cumin, pepper, ginger, curry leaves.", "Mix, add salt, and serve hot."]
+    },
+    "Sakkarai Pongal": {
+      "ingredients": ["1 cup rice", "1/2 cup moong dal", "Jaggery", "Ghee", "Cashews", "Raisins", "Cardamom"],
+      "steps": ["Cook rice and dal.", "Melt jaggery with little water.", "Mix with rice-dal, add ghee, cardamom, nuts."]
+    },
+    "Avial": {
+      "ingredients": ["Mixed vegetables", "Coconut", "Cumin", "Green chilli", "Yogurt", "Curry leaves", "Coconut oil", "Salt"],
+      "steps": ["Cook vegetables.", "Grind coconut, cumin, chilli.", "Mix with veggies, add yogurt and coconut oil."]
+    },
+    "Ada Pradhaman": {
+      "ingredients": ["Rice ada", "Jaggery", "Coconut milk", "Ghee", "Cashews", "Raisins", "Cardamom"],
+      "steps": ["Cook ada.", "Make jaggery syrup.", "Combine with coconut milk; finish with ghee and nuts."]
+    },
+    "Sarson ka Saag": {
+      "ingredients": ["Mustard greens", "Spinach", "Makki atta", "Ghee", "Ginger", "Garlic", "Green chillies", "Spices", "Salt"],
+      "steps": ["Cook and mash greens.", "Sauté ginger-garlic and spices in ghee.", "Add greens and simmer."]
+    },
+    "Makki di Roti": {
+      "ingredients": ["Makki atta (corn flour)", "Warm water", "Salt", "Ghee"],
+      "steps": ["Knead dough.", "Pat rotis by hand and cook on tawa.", "Serve with ghee."]
+    },
+    "Khichuri": {
+      "ingredients": ["Rice", "Moong dal", "Ghee", "Cumin", "Bay leaf", "Turmeric", "Salt"],
+      "steps": ["Dry roast dal.", "Cook rice and dal with spices.", "Finish with ghee."]
+    },
+    "Labra": {
+      "ingredients": ["Mixed vegetables", "Panch phoron", "Mustard oil", "Turmeric", "Salt"],
+      "steps": ["Tempering with panch phoron.", "Cook vegetables until tender."]
+    },
+    "Sheer Khurma": {
+      "ingredients": ["Vermicelli", "Milk", "Dates", "Sugar", "Nuts", "Cardamom", "Ghee"],
+      "steps": ["Fry seviyan in ghee.", "Boil milk; add seviyan, dates, sugar.", "Finish with nuts and cardamom."]
+    },
+    "Plum Cake": {
+      "ingredients": ["Flour", "Butter", "Sugar", "Eggs", "Dried fruits", "Spices", "Baking powder"],
+      "steps": ["Soak fruits.", "Cream butter and sugar; add eggs.", "Fold dry ingredients; bake."]
+    },
+    "Panjiri": {
+      "ingredients": ["Whole wheat flour", "Ghee", "Sugar", "Nuts", "Poppy seeds", "Cardamom"],
+      "steps": ["Roast flour in ghee.", "Add sugar and nuts.", "Mix well and serve."]
+    },
+    "Makhan Mishri": {
+      "ingredients": ["Fresh butter", "Mishri (rock sugar)", "Cardamom"],
+      "steps": ["Mix all ingredients and serve."]
+    },
+    "Kheer": {
+      "ingredients": ["Milk", "Rice", "Sugar", "Cardamom", "Nuts", "Saffron"],
+      "steps": ["Simmer milk with rice.", "Add sugar and flavorings."]
+    },
+    "Malpua": {
+      "ingredients": ["Flour", "Milk", "Sugar", "Fennel", "Ghee"],
+      "steps": ["Make batter.", "Fry small pancakes.", "Dip in sugar syrup."]
+    },
+    "Ugadi Pachadi": {
+      "ingredients": ["Neem flowers", "Jaggery", "Tamarind", "Green chilli", "Salt", "Water"],
+      "steps": ["Mix all ingredients to balance flavors."]
+    },
+    "Pulihora": {
+      "ingredients": ["Cooked rice", "Tamarind pulp", "Mustard", "Curry leaves", "Peanuts", "Turmeric", "Oil", "Salt"],
+      "steps": ["Make tempering with spices and peanuts.", "Mix with tamarind and rice."]
+    },
+    "Til Pitha": {
+      "ingredients": ["Rice flour", "Sesame", "Jaggery", "Ghee"],
+      "steps": ["Make dough.", "Stuff sesame-jaggery.", "Steam or pan cook."]
+    },
+    "Gajak": {
+      "ingredients": ["Sesame", "Jaggery", "Ghee"],
+      "steps": ["Cook jaggery to hard-ball stage.", "Mix sesame; set and cut."]
+    },
+    "Til Ladoo": {
+      "ingredients": ["Sesame", "Jaggery", "Ghee"],
+      "steps": ["Roast sesame.", "Cook jaggery.", "Mix and roll ladoos."]
+    },
+    "Thekua": {
+      "ingredients": ["Wheat flour", "Jaggery", "Ghee", "Fennel", "Grated coconut"],
+      "steps": ["Make dough with jaggery syrup.", "Shape and deep-fry."]
+    },
+    "Vishu Kanji": {
+      "ingredients": ["Rice", "Moong dal", "Coconut milk", "Salt"],
+      "steps": ["Cook rice and dal.", "Add coconut milk and simmer."]
+    },
+    "Chicken Biryani": {
+      "ingredients": [
+        "2 cups basmati rice", "500g chicken", "2 onions", "2 tomatoes",
+        "Ginger-garlic paste", "Yogurt", "Biryani masala", "Saffron", "Mint leaves", "Coriander leaves"
+      ],
+      "steps": [
+        "Marinate chicken with yogurt and spices for 2 hours.",
+        "Cook rice until 70% done.",
+        "Layer chicken and rice in a pot.",
+        "Cook on dum (steam) for 20 minutes and serve."
+      ]
+    }
+  },
+  "recipeVideos": {
+    "Karanji": "https://youtu.be/I6n-1KJPmds?si=GhH7S5zcsyL5q0yV",
+    "Chakli": "https://youtu.be/-9HY4uwrdsI?si=czbNIZlCu7YEvRNp",
+    "Shankarpali": "https://youtu.be/xogA3vcnhRc?si=c2nLQJWGz47KiTqz",
+    "Ladoo": "https://youtu.be/M7vbHUOgAKw?si=7GMWQqEzvKaDb7Co",
+    "Chivda": "https://youtu.be/KqTyBdfbtGM?si=OLGc-_ahR89Z4J-U",
+    "Ukadiche Modak": "https://youtu.be/syC-WXY0I48?si=nXxkT84WOk_POZJo",
+    "Fried Modak": "https://youtu.be/J6y6Jy-0yTM?si=BIBz4KuNXr8hJxbR",
+    "Puran Poli": "https://youtu.be/zZ_jUpD2gR0?si=jepOa2c8qUkDFEut",
+    "Tilgul Ladoo": "https://youtu.be/-sz2N_rmxpY?si=tc9bPlwQNbwuQlWs",
+    "Til Chikki": "https://youtu.be/Rl3VQULdrA0?si=cydl3-8FiESEfU6Z",
+    "Bhakri": "https://youtu.be/ieOyI_kdE-M?si=WTWpaWeq0zHHUjVA",
+    "Khichdi": "https://youtu.be/8FYIrSjgZGc?si=kerzG_EF93kQ-Uho",
+    "Thandai": "https://youtu.be/go1mkLODujA?si=xlNzn1FOV_8K-hrR",
+    "Dahi Vada": "https://youtu.be/Jhmjty652Uc?si=GA-99AgKtHfeYqdJ",
+    "Gujia": "https://youtube.com/shorts/VQfF4N0dBs0?si=S-BIGPmVdB3lDPvH",
+    "Sabudana Khichdi": "https://youtu.be/FzdQlMeUT6U?si=gedbT2Tx3fPC_7Ej",
+    "Sabudana Vada": "https://youtu.be/0xlegisopas?si=Sty2nhvzD8tT2eyG",
+    "Rajgira Ladoo": "https://youtu.be/JvSPQgOIacs?si=NrY8-N05mDct90rO",
+    "Peanut Poha": "https://youtube.com/shorts/zOF9BTSX7YA?si=9jW3o9XWApnoYOAm",
+    "Shrikhand Puri": "https://youtu.be/IRXkLLmdhGs?si=8_DFQ1kU-wRC_omZ",
+    "Aamti": "https://youtube.com/shorts/xV7BgqEvxVI?si=Nk6_ND4tAVPNwkDi",
+    "Basundi": "https://youtube.com/shorts/TWRjNIGlmWM?si=PdqXTJKf4Wd37g1V",
+    "Ven Pongal": "https://youtube.com/shorts/63ZfOaULo74?si=lkwEBC-xGWKZXsAU",
+    "Sakkarai Pongal": "https://youtu.be/QekVNg3OVZc?si=aHcdZG_FEGFCOx0I",
+    "Avial": "https://youtu.be/4IiBJEvdOa4?si=Uy9YabZFSzdxun2v",
+    "Ada Pradhaman": "https://youtu.be/uxflOm6-Uls?si=CKjajoxqsZ87JZuJ",
+    "Sarson ka Saag": "https://youtu.be/SGZhU2l9HJc?si=QMZxT5FbZRoCp3YR",
+    "Makki di Roti": "https://youtu.be/KlqvgneEKjY?si=5mBbN-sAGrZOMxTM",
+    "Khichuri": "https://youtube.com/shorts/XXMp3knqUAw?si=DPJw2yKnYZ-9rZeB",
+    "Labra": "https://youtube.com/shorts/1KW9mxzrRjA?si=gA7queF6-rXki0Y1",
+    "Sheer Khurma": "https://youtube.com/shorts/NjJNm1-XbHo?si=PJ3PElCE_Vnd1jn3",
+    "Plum Cake": "https://youtube.com/shorts/M5G8l78PbkE?si=ekaCgZVDrBqfiU5l",
+    "Panjiri": "https://youtube.com/shorts/_uJJIAqlIiI?si=PYTc83TpHerLV6iN",
+    "Makhan Mishri": "https://youtube.com/shorts/2Pve4AbItJA?si=30H_v80W972ajLLg",
+    "Kheer": "https://youtube.com/shorts/-4Rqr70l98Q?si=g4aUf4ZfUN7zXTbw",
+    "Malpua": "https://youtube.com/shorts/qyyfl3VCLAY?si=8RrxIv1rv9LbRSc4",
+    "Ugadi Pachadi": "https://youtube.com/shorts/y1X28sRRm9U?si=NmbbGZTXQB8Xg6_C",
+    "Pulihora": "https://youtube.com/shorts/pMZYp-ftm4c?si=7M8h0mAI1TGFlRxi",
+    "Til Pitha": "https://youtube.com/shorts/Kwv3G7kRmec?si=5Qxa-DIjhiG_TM9m",
+    "Gajak": "https://youtube.com/shorts/6WMJFmeJUL0?si=8-H_zWVb3i7CG02p",
+    "Til Ladoo": "https://youtube.com/shorts/e4V2RM36H_A?si=E6HQ8LCTA5HsqUG1",
+    "Thekua": "https://youtube.com/shorts/go6Gwkp0wCk?si=YAXsWbtU-hwEZx2W",
+    "Vishu Kanji": "https://youtube.com/shorts/FLU-yMxAibA?si=mIlEy_JzYrW5LjRe",
+    "Chicken Biryani": "https://www.youtube.com/results?search_query=chicken+biryani+recipe"
+  },
+  "languages": [
+    "English", "Marathi", "Hindi", "Gujarati", "Bengali", "Tamil", "Telugu", "Kannada",
+    "Malayalam", "Punjabi", "Odia", "Assamese", "Urdu", "Sanskrit", "Konkani", "Maithili",
+    "Sindhi", "Kashmiri", "Nepali", "Santali"
+  ],
+  "translations": {
+    "English": {
+      "app_title": "Festival Recipe Recommender",
+      "choose_language": "Choose Language:",
+      "select_festival": "Select a Festival:",
+      "select_dish": "Select a Dish:",
+      "button": "Show",
+      "recommended_for": "Recommended Dishes for",
+      "ingredients": "Ingredients",
+      "steps": "Steps",
+      "choose_placeholder": "-- Choose --",
+      "ingredients_input_label": "Enter ingredients (comma separated):",
+      "search": "Search",
+      "results_for": "Results for",
+      "no_matches": "No recipes matched your ingredients.",
+      "cook_now": "Cook Now",
+      "start_cooking": "Cook Now",
+      "next_step": "Next Step →",
+      "finished": "Recipe Completed",
+      "step_of": "Step {current} of {total}",
+      "days_left_for": "days left for",
+      "rate_this": "Rate this recipe:",
+      "average_rating": "Average rating:",
+      "submit_rating": "Submit Rating",
+      "no_ratings": "No ratings yet",
+      "watch_on_youtube": "Watch on YouTube"
+    }
+  }
+}
+
