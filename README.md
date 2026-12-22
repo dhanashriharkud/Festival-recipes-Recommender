@@ -1,6 +1,10 @@
 # 🎉 Festival Recipes Recommender
 
-A beautiful, responsive static web application for discovering festival recipes. Fully ready for GitHub Pages deployment!
+A static web application for discovering festival recipes by festival and available ingredients, with multilingual support and external recipe API integration.
+
+## Technology stack
+
+HTML, CSS, JavaScript, JSON, TheMealDB API and browser localStorage. No backend required.
 
 ## ✨ Features
 
@@ -11,7 +15,7 @@ A beautiful, responsive static web application for discovering festival recipes.
 - **Step-by-step cooking guide** - Interactive cooking instructions
 - **YouTube video integration** - Watch cooking videos
 - **Recipe ratings** - Rate and review recipes (stored in browser)
-- **Responsive design** - Works perfectly on all devices
+- **Responsive design** - Designed for mobile, tablet and desktop
 - **Real-time countdown timers** - See days left for each festival
 - **Ingredient auto-suggestions** - Smart auto-complete for common ingredients
 
@@ -142,7 +146,7 @@ English, Marathi, Hindi, Gujarati, Bengali, Tamil, Telugu, Kannada, Malayalam, P
 - **No API Keys Needed** - TheMealDB uses a free demo key
 - **Client-Side Storage** - Ratings are stored in browser localStorage
 - **Responsive Design** - Works on mobile, tablet, and desktop
-- **Fast Loading** - Optimized for performance
+- **Static delivery** - No application server required
 
 ## 🐛 Troubleshooting
 
@@ -161,7 +165,7 @@ English, Marathi, Hindi, Gujarati, Bengali, Tamil, Telugu, Kannada, Malayalam, P
 
 ## 📄 License
 
-This project is open source and available under the MIT License.
+Check the repository for an applicable license before reusing or redistributing the code.
 
 ## 🤝 Contributing
 
